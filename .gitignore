@@ -1,0 +1,29 @@
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Private datasets
+data/raw/
+data/private/
+data/processed/
+
+# Vector indexes and downloaded models
+data/indexes/
+models/
+checkpoints/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
